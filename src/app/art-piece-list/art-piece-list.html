@@ -1,0 +1,16 @@
+<div *ngFor="let artPiece of artPieces" >
+  <div (click)="ArtService.setArtPiece(artPiece)" [routerLink]='["/artPieces", artPiece.id]' routerLinkActive="active" style="border: 1px solid black">
+    <p>
+      ID: {{artPiece.id}}
+    </p>
+    <p>
+      Name: {{artPiece.name}}
+    </p>
+    <p>
+      Artist: {{artPiece.artist}}
+    </p>
+    <p>
+      Year Created: {{artPiece.yearCreated}}
+    </p>
+  </div>
+</div>

@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+*{
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+}
+#message{
+  font-family: "DM Sans", sans-serif;
+  align-items: center;
+  margin:  0 0 5em 0;
+}
+#message h1{
+  font-size: 3rem;
+}
+#message p{
+  align-self: end;
+  list-style-type: decimal;
+}
+div img:first-child{
+  width: 50px;
+  height: 50px;
+  filter: grayscale(1) invert(1);
+}
+div img:last-child{
+  width: 500px;
+  height: 500px;
+  filter: grayscale(1) invert(1);
+}
+body{
+  display: flex;
+  flex-direction: column;
+}
+#bobGame{
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  justify-content: space-around;
+}
+@keyframes bobExcited {
+  0% { transform: scale(1) rotate(0deg); }
+  25% { transform: scale(1.25) rotate(-2deg); }
+  50% { transform: scale(1.5) rotate(2deg); filter: contrast(9); }
+  75% { transform: scale(1.25) rotate(-2deg); }
+  100% { transform: scale(1) rotate(0deg); }
+}
+
+.excited {
+  animation: bobExcited 0.6s ease;
+}
+
+a{
+  text-decoration: none;
+}

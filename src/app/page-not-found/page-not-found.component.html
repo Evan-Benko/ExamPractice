@@ -1,0 +1,13 @@
+<body>
+  <div id="message">
+    <h1>Sorry We Couldn't Find This Page</h1>
+    <h2>while you're here why not give bob some food</h2>
+    <a routerLink="/meals" routerLinkActive="active">Take Me To Safety</a>
+  </div>
+
+
+  <div id="bobGame">
+    <img id="slice" src="assets/slice.png" alt="Pizza Slice" (mousedown)="onPizzaGrab()" (mouseup)="onPizzaDrop()">
+    <img id="bob" src="assets/bob.png" alt="Hungry Bob" [class.excited]="bobExcited">
+  </div>
+</body>
